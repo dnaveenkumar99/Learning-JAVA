@@ -27,5 +27,6 @@ public class Main{
 			rev= rev + str.charAt(i);
 		}
 		System.out.println(rev);
+		sc.close();
 	}
 }
