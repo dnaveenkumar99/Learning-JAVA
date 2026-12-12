@@ -14,6 +14,7 @@ public class Demo{
 			System.out.print(" ");
 			
 		}
+		sc.close();
 	}
 }
 
@@ -37,5 +38,6 @@ public class Demo{
 			}
 			System.out.print(" ");
 		}
+		sc.close();
 	}
 }
